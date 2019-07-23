@@ -10,8 +10,9 @@ import sys
 
 with open(sys.argv[1], 'rt') as fin:
     commit_msg = fin.readline()
-match = re.match("[a-zA-Z]+(\([a-zA-Z]+\))?: .+", commit_msg)
-if match is None or match.span()[0]:
+match1 = re.match(r"[a-zA-Z]+(\([a-zA-Z]+\))?: .+", commit_msg)
+match2 = re.match(r"Merge branch '\S+' into \S+", commit_msg)
+if match1 is None and match2 is None:
     print("\033[31m{}\033[0m".format("WARNING: invalid commit message"))
     exit(1)
 ```
