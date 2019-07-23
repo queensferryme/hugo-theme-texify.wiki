@@ -23,7 +23,13 @@ The hook requires your commit message to be formatted like *type(scope): descrip
 - refactor (refactor codes, rename variables, etc)
 - chore (other miscellaneous tasks)
 
-**Examples**: `fix: stop syncing when network unavailable`, `feat(ui): add pagination for index`, `chors(deps): update node dependencies completely`
+**Examples**: 
+
+`fix: stop syncing when network unavailable`
+
+ `feat(ui): add pagination for index`
+
+`chors(deps): update node dependencies completely`
 
 # Git Flow Workflow
 
