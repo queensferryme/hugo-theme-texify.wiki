@@ -18,19 +18,20 @@ if match1 is None and match2 is None:
 ```
 
 The hook requires your commit message to be formatted like *type(scope): description*, of which *scope* field is **optional**. You're encouraged to start *description* field with a **verb**. Although the hook does not restrict your choice of commit *type*, we sincerely recommend you to use one of the following words (as a convention) as your *type*:
-- feat (introduce a new feature / functionality)
+- feat (introduce or working on a new feature / functionality)
 - fix (fix a bug / potential vulnerability)
 - style (format codes, correc misspellings, etc)
 - refactor (refactor codes, rename variables, etc)
 - chore (other miscellaneous tasks)
+- docs (ducument)
 
 **Examples**: 
 
 `fix: stop syncing when network unavailable`
 
- `feat(ui): add pagination for index`
+`feat(ui): add pagination for index`
 
-`chors(deps): update node dependencies completely`
+`chore(deps): update node dependencies completely`
 
 # Git Flow Workflow
 
